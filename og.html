@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OG card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 630px; }
+  body {
+    background: #0a0b0d;
+    color: #f3f1ea;
+    font-family: "Inter", sans-serif;
+    position: relative;
+    overflow: hidden;
+  }
+  .glow {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(700px 420px at 8% -10%, rgba(215,255,106,.16), transparent 62%),
+      radial-gradient(600px 380px at 92% 108%, rgba(215,255,106,.08), transparent 65%);
+  }
+  .grid {
+    position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(243,241,234,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(243,241,234,.055) 1px, transparent 1px);
+    background-size: 80px 80px;
+    mask-image: radial-gradient(80% 80% at 50% 40%, #000 30%, transparent 100%);
+  }
+  .inner { position: relative; padding: 72px 80px; height: 100%; display: flex; flex-direction: column; }
+  .eyebrow {
+    display: flex; align-items: center; gap: 12px;
+    font-family: ui-monospace, Menlo, monospace;
+    font-size: 15px; letter-spacing: .2em; text-transform: uppercase; color: #8f918f;
+  }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: #d7ff6a; box-shadow: 0 0 0 6px rgba(215,255,106,.12); }
+  h1 {
+    margin-top: 46px;
+    font-size: 78px; font-weight: 500; line-height: 1.02; letter-spacing: -.045em;
+    max-width: 15ch;
+  }
+  h1 em { font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; color: #d7ff6a; }
+  .row {
+    margin-top: auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 40px;
+    border-top: 1px solid rgba(243,241,234,.12); padding-top: 28px;
+  }
+  .name { font-size: 24px; font-weight: 500; letter-spacing: -.02em; }
+  .sub { margin-top: 6px; font-family: ui-monospace, Menlo, monospace; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: #8f918f; }
+  .url { font-family: ui-monospace, Menlo, monospace; font-size: 15px; letter-spacing: .08em; color: #d7ff6a; }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="grid"></div>
+  <div class="inner">
+    <p class="eyebrow"><span class="dot"></span> Fullstack developer — Kampala, Uganda</p>
+    <h1>Software that <em>keeps working</em> when the network doesn't.</h1>
+    <div class="row">
+      <div>
+        <div class="name">Paul Obunga</div>
+        <div class="sub">11 years · Web · Mobile · Offline-first</div>
+      </div>
+      <div class="url">paulobunga.github.io</div>
+    </div>
+  </div>
+</body>
+</html>

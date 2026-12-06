@@ -1,138 +1,337 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Paul Obunga - Software Developer Portfolio</title>
-    <style>
-        /* CSS Reset */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            color: #333;
-        }
-        #header {
-            background-color: #333;
-            color: #fff;
-            padding: 20px;
-            text-align: center;
-            position: sticky;
-            top: 0;
-            width: 100%;
-            z-index: 1000;
-        }
-        #header h1 {
-            margin: 0;
-            font-size: 2em;
-        }
-        #header p {
-            margin: 5px 0;
-        }
-        #container {
-            width: 90%;
-            max-width: 800px;
-            margin: 20px auto;
-            background-color: #fff;
-            padding: 20px;
-            border-radius: 8px;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-        }
-        h2 {
-            margin: 0 0 15px;
-            color: #333;
-            font-size: 1.5em;
-        }
-        p {
-            line-height: 1.6;
-            margin: 0 0 15px;
-        }
-        ul {
-            padding: 0;
-            list-style: none;
-            margin: 0;
-        }
-        ul li {
-            background: #eee;
-            margin: 5px 0;
-            padding: 10px;
-            border-radius: 4px;
-        }
-        .contact-info {
-            margin-top: 20px;
-            padding: 20px;
-            background-color: #f9f9f9;
-            border: 1px solid #ddd;
-            border-radius: 8px;
-        }
-        .contact-info h2 {
-            font-size: 1.2em;
-            margin-bottom: 15px;
-        }
-        .contact-info p {
-            margin: 5px 0;
-        }
-        #footer {
-            background-color: #333;
-            color: #fff;
-            text-align: center;
-            padding: 10px;
-            position: relative;
-            bottom: 0;
-            width: 100%;
-        }
-        @media (max-width: 600px) {
-            #container {
-                width: 95%;
-                padding: 15px;
-            }
-            h1 {
-                font-size: 1.5em;
-            }
-            h2 {
-                font-size: 1.2em;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paul Obunga — Fullstack Developer, Kampala</title>
+  <meta name="description" content="Paul Obunga is a fullstack developer in Kampala, Uganda. Eleven years building production web, mobile and offline-first systems for government and enterprise clients. Available for contract and part-time remote work.">
+  <meta name="author" content="Paul Obunga">
+  <meta name="theme-color" content="#0A0B0D">
+  <link rel="canonical" href="https://paulobunga.github.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://paulobunga.github.io/">
+  <meta property="og:title" content="Paul Obunga — Fullstack Developer">
+  <meta property="og:description" content="Eleven years building production web, mobile and offline-first systems. Available for contract and part-time remote work from Kampala, Uganda (UTC+3).">
+  <meta property="og:image" content="https://paulobunga.github.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Paul Obunga — Fullstack Developer">
+  <meta name="twitter:description" content="Eleven years building production web, mobile and offline-first systems. Available for contract work from Kampala, Uganda.">
+  <meta name="twitter:image" content="https://paulobunga.github.io/og.png">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Paul Obunga",
+    "jobTitle": "Fullstack Software Developer",
+    "url": "https://paulobunga.github.io/",
+    "email": "mailto:paulobunga.one@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Gayaza, Wakiso District",
+      "addressCountry": "UG"
+    },
+    "sameAs": ["https://github.com/paulobunga"],
+    "knowsAbout": ["React", "Node.js", "TypeScript", "PHP", "Laravel", "MySQL", "PostgreSQL", "React Native", "Android", "offline-first systems", "API integration", "RFID", "biometrics"]
+  }
+  </script>
 </head>
 <body>
-    <div id="header">
-        <h1>Paul Obunga</h1>
-        <p>Software Developer from Kampala, Uganda</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="#top" aria-label="Paul Obunga — home">
+        <span class="brand__mark" aria-hidden="true">PO</span>
+        <span class="brand__name">Paul Obunga</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#stack">Stack</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn--sm" href="mailto:paulobunga.one@gmail.com?subject=Project%20enquiry">Hire me</a>
     </div>
-    <div id="container">
-        <h2>About Me</h2>
-        <p>Hello! I'm Paul Obunga, a software developer based in Kampala, Uganda. I have 4 years of experience in web development, specializing in HTML, CSS, and JavaScript. I am passionate about creating beautiful and functional web applications.</p>
-        <h2>Experience</h2>
-        <p>I have been working in web development for the past 2 years. During this time, I have gained extensive experience in building responsive and interactive websites.</p>
-        <h2>Skills</h2>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>jQuery</li>
-        </ul>
-        <h2>Additional Learning</h2>
-        <p>In 2015, I began learning PHP, MySQL, and Content Management System Design. I used Adobe Dreamweaver and Notepad++ to enhance my skills in web development.</p>
-        <div class="contact-info">
-            <h2>Contact Information</h2>
-            <p><strong>Phone:</strong> +256755967552</p>
-            <p><strong>Email:</strong> <a href="mailto:paulobunga.one@gmail.com">paulobunga.one@gmail.com</a></p>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <p class="eyebrow reveal">
+          <span class="dot" aria-hidden="true"></span>
+          Fullstack developer — Kampala, Uganda
+        </p>
+
+        <h1 class="hero__title reveal" style="--i:1">
+          Software that <em>keeps working</em> when the network&nbsp;doesn't.
+        </h1>
+
+        <div class="hero__bottom">
+          <div class="hero__copy reveal" style="--i:2">
+            <p class="lede">
+              Eleven years building production web, mobile and offline-first systems — including
+              three still running at Uganda's national health professions board.
+            </p>
+            <div class="actions">
+              <a class="btn" href="#work">View selected work</a>
+              <a class="btn btn--ghost" href="mailto:paulobunga.one@gmail.com?subject=Project%20enquiry">
+                Start a project
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11 11 3M11 3H5M11 3v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+            <p class="availability">
+              <span class="dot" aria-hidden="true"></span>
+              Open to contract &amp; part-time remote work · 2–4 hrs overlap with EU/US
+            </p>
+          </div>
+
+          <aside class="status reveal" style="--i:3" aria-label="Example of offline-first sync behaviour">
+            <div class="status__head">
+              <span class="status__label">Sync log</span>
+              <span class="status__live"><span class="dot dot--sm" aria-hidden="true"></span>offline-safe</span>
+            </div>
+            <div class="status__rows">
+              <div class="row"><span>Local queue</span><span class="row__value">148 records</span></div>
+              <div class="row"><span>Connection</span><span class="row__value row__value--warn">Offline</span></div>
+              <div class="row"><span>Strategy</span><span class="row__value">Store → retry → sync</span></div>
+              <div class="row"><span>Last sync</span><span class="row__value">14:02 · UTC+3</span></div>
+            </div>
+            <div class="status__bar" aria-hidden="true"><span></span></div>
+            <p class="status__foot">100% saved locally — nothing lost on disconnect.</p>
+          </aside>
         </div>
+
+        <dl class="stats reveal" style="--i:4">
+          <div class="stats__item">
+            <dt>Paid experience</dt>
+            <dd>11 <span>years</span></dd>
+          </div>
+          <div class="stats__item">
+            <dt>National systems</dt>
+            <dd>3 <span>in production</span></dd>
+          </div>
+          <div class="stats__item">
+            <dt>Time zone</dt>
+            <dd>UTC+3 <span>2–4h overlap</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span class="num">01</span> Selected work</p>
+          <h2>Systems built for real conditions.</h2>
+          <p class="section__note">
+            Client systems are private. Reference letters and a walkthrough are available on request —
+            no client data or source code is published here.
+          </p>
+        </div>
+
+        <div class="work__grid">
+          <article class="project project--wide reveal" style="--i:1">
+            <div class="project__head">
+              <span class="project__index">01</span>
+              <span class="tag tag--accent">Featured · Public sector</span>
+            </div>
+            <div class="project__body">
+              <div class="project__main">
+                <h3>UHPAB Student Registration &amp; Exam Management Suite</h3>
+                <p class="project__meta">2023 — Present · Lead Fullstack Developer</p>
+                <p class="project__desc">
+                  Three production systems for Uganda's national health professions assessment board:
+                  candidate registration, exam information management, and an offline-first marksheet
+                  entry tool that captures exam records where connectivity is unreliable and syncs them later.
+                </p>
+                <ul class="project__stack" aria-label="Technologies">
+                  <li>React</li><li>Node.js</li><li>Express</li><li>MySQL</li><li>Offline-first</li><li>Service workers</li><li>REST APIs</li>
+                </ul>
+              </div>
+              <div class="project__aside">
+                <ul class="points">
+                  <li>Three systems live and in daily use by a national board.</li>
+                  <li>Offline capture with safe, resumable sync on reconnect.</li>
+                  <li>Maintained since 2023 — bug fixes, support, iteration.</li>
+                </ul>
+                <p class="proof"><span aria-hidden="true">●</span> Private · reference on request</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" style="--i:2">
+            <div class="project__head">
+              <span class="project__index">02</span>
+              <span class="tag">Enterprise</span>
+            </div>
+            <h3>BigBox Africa Asset Management Platform</h3>
+            <p class="project__meta">2018 · Fullstack — Mobile, Web &amp; Hardware</p>
+            <p class="project__desc">
+              A single asset-tracking platform across React Native mobile, an Angular dashboard and a
+              Node.js/MySQL backend. Custom C++ bindings drove mobile RFID readers; field devices and
+              the dashboard stayed in sync live.
+            </p>
+            <ul class="project__stack" aria-label="Technologies">
+              <li>React Native</li><li>Angular</li><li>Node.js</li><li>MySQL</li><li>Socket.io</li><li>C++</li><li>RFID</li>
+            </ul>
+            <p class="proof"><span aria-hidden="true">●</span> Private · reference on request</p>
+          </article>
+
+          <article class="project reveal" style="--i:3">
+            <div class="project__head">
+              <span class="project__index">03</span>
+              <span class="tag">Government</span>
+            </div>
+            <h3>OPM / PMDU HRM Attend App</h3>
+            <p class="project__meta">Public sector · Ministry of Health &amp; Ministry of Education</p>
+            <p class="project__desc">
+              An Android attendance app for the Prime Minister's Delivery Unit, logging attendance at
+              health centres and schools with custom C++ fingerprint capture and face-recognition models.
+            </p>
+            <ul class="project__stack" aria-label="Technologies">
+              <li>Android / Java</li><li>C++</li><li>Fingerprint</li><li>Face recognition</li><li>REST APIs</li>
+            </ul>
+            <p class="proof"><span aria-hidden="true">●</span> Private · reference on request</p>
+          </article>
+
+          <article class="project project--muted reveal" style="--i:4">
+            <div class="project__head">
+              <span class="project__index">04</span>
+              <span class="tag">Own venture</span>
+            </div>
+            <h3>Litesails Hosting Platform</h3>
+            <p class="project__meta">2025 · Founder / Systems Administrator</p>
+            <p class="project__desc">
+              A hosting business run on my own VPS: cPanel/WHM, domains, DNS, SSL provisioning and billing,
+              end to end. Closed when the server term expired — the deployment and operations experience is
+              production-grade.
+            </p>
+            <ul class="project__stack" aria-label="Technologies">
+              <li>Linux VPS</li><li>cPanel / WHM</li><li>DNS</li><li>SSL</li><li>Docker</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section section--stack" id="stack">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span class="num">02</span> Stack</p>
+          <h2>Tools I reach for.</h2>
+        </div>
+
+        <div class="stack__grid">
+          <div class="stack__group reveal" style="--i:1">
+            <h3>Frontend</h3>
+            <ul><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Vue</li><li>HTML &amp; CSS</li></ul>
+          </div>
+          <div class="stack__group reveal" style="--i:2">
+            <h3>Backend &amp; data</h3>
+            <ul><li>Node.js / Express</li><li>PHP / Laravel</li><li>Python / Flask</li><li>MySQL</li><li>PostgreSQL</li></ul>
+          </div>
+          <div class="stack__group reveal" style="--i:3">
+            <h3>Mobile &amp; integration</h3>
+            <ul><li>React Native</li><li>Android (Java)</li><li>Socket.io</li><li>REST &amp; third-party APIs</li><li>E-commerce</li></ul>
+          </div>
+          <div class="stack__group reveal" style="--i:4">
+            <h3>Offline &amp; hardware</h3>
+            <ul><li>Offline-first sync</li><li>Service workers</li><li>C++ bindings</li><li>RFID readers</li><li>Fingerprint &amp; face models</li></ul>
+          </div>
+          <div class="stack__group reveal" style="--i:5">
+            <h3>Infrastructure</h3>
+            <ul><li>Linux VPS</li><li>cPanel / WHM</li><li>DNS &amp; SSL</li><li>Docker</li><li>Git</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap about__grid">
+        <div class="about__text reveal">
+          <p class="eyebrow"><span class="num">03</span> About</p>
+          <h2>I build for the day after launch.</h2>
+          <p>
+            I'm Paul Obunga, a fullstack developer based in Gayaza, Uganda. I've been writing code since
+            2013 and paid for it since 2015 — mostly through agencies and contractors, building systems
+            that public institutions and enterprises depend on.
+          </p>
+          <p>
+            Today I work directly with clients. My focus is software that holds up in the real world:
+            offline-first data capture, real-time sync, hardware integration, and APIs that keep running
+            long after the handover.
+          </p>
+          <p>
+            Some of that work sits behind government firewalls and can't be shown. What I can show is how
+            I think, and what I've shipped.
+          </p>
+          <blockquote>
+            “Find the constraint first — bad connectivity, low-end devices, an unfinished handover — then
+            design around it.”
+          </blockquote>
+        </div>
+
+        <aside class="facts reveal" style="--i:2">
+          <dl>
+            <div><dt>Based</dt><dd>Gayaza, Uganda<br><span>UTC+3</span></dd></div>
+            <div><dt>Experience</dt><dd>11 years paid<br><span>Coding since 2013</span></dd></div>
+            <div><dt>Focus</dt><dd>Fullstack, offline-first<br><span>Hardware &amp; API integration</span></dd></div>
+            <div><dt>Availability</dt><dd>Contract &amp; part-time<br><span>2–4 hrs EU/US overlap</span></dd></div>
+            <div><dt>Company</dt><dd>Litesails Cloud &amp; Enterprise<br><span>Solutions (U) Ltd</span></dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--contact" id="contact">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="eyebrow"><span class="num">04</span> Contact</p>
+          <h2 class="contact__title">Have a system that needs to work?</h2>
+          <p class="contact__lede">
+            I'm taking on contract and part-time remote work. If you have a project — or a half-finished
+            system that needs rescuing — send me the details and I'll tell you honestly whether I can help.
+          </p>
+          <a class="contact__mail" href="mailto:paulobunga.one@gmail.com" id="mail-link">
+            <span>paulobunga.one@gmail.com</span>
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M19 5H9M19 5v10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <div class="contact__links">
+            <a href="https://github.com/paulobunga" target="_blank" rel="noopener">GitHub</a>
+            <!-- Add LinkedIn and Upwork profile URLs here once confirmed -->
+            <button class="copy-btn" type="button" data-copy="paulobunga.one@gmail.com" aria-live="polite">
+              <span class="copy-btn__text">Copy email</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <p>© <span id="year">2026</span> Paul Obunga · Kampala, Uganda</p>
+      <p class="site-footer__note">Built by hand · Hosted on GitHub Pages</p>
+      <a class="to-top" href="#top">Back to top ↑</a>
     </div>
-    <div id="footer">
-        <p>&copy; 2015 Paul Obunga</p>
-    </div>
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script>
-        $(document).ready(function() {
-            // Example jQuery code to demonstrate usage
-            console.log("jQuery is working!");
-        });
-    </script>
+  </footer>
+
+  <script src="main.js" defer></script>
 </body>
 </html>

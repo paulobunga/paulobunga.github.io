@@ -62,5 +62,5 @@ chrome --headless --disable-gpu --screenshot=og.png --window-size=1200,630 og.ht
 
 ## Future additions
 
-- Upwork profile link (waiting on the confirmed URL)
+- Optional: a headshot, and 1–2 client quotes once reference letters arrive
 - Optional: a sanitised public demo of the offline-first pattern, using fake data

@@ -16,6 +16,7 @@ Plain HTML, CSS and a little JavaScript. No build step, no dependencies, no fram
 | `styles.css` | Design system (colours, type, layout, motion) |
 | `main.js` | Scroll state, reveal animations, copy-email |
 | `og.html` | 1200×630 social preview source, rendered to `og.png` |
+| `signature.png` | Handwritten signature mark (transparent), header and footer |
 | `404.html` | Custom not-found page |
 | `favicon.svg` | Monogram icon |
 | `robots.txt`, `sitemap.xml` | Search engine basics |

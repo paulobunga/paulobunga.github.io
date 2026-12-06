@@ -62,5 +62,5 @@ chrome --headless --disable-gpu --screenshot=og.png --window-size=1200,630 og.ht
 
 ## Future additions
 
-- LinkedIn and Upwork profile links (waiting on confirmed URLs)
+- Upwork profile link (waiting on the confirmed URL)
 - Optional: a sanitised public demo of the offline-first pattern, using fake data

@@ -1,6 +1,6 @@
 # paulobunga.github.io
 
-Personal portfolio for **Paul Obunga** — fullstack software developer, Kampala, Uganda.
+Personal portfolio for **Paul Obunga** — Next.js & Node.js full-stack developer, Kampala, Uganda.
 
 Live at **https://paulobunga.github.io**
 
@@ -16,7 +16,7 @@ This is now a multi-page static site. No build step, no dependencies, no framewo
 | `work.html` | Selected work / case studies |
 | `about.html` | About page — background, focus, availability |
 | `blog/index.html` | Blog archive / listing page |
-| `blog/welcome-to-the-blog.html` | Sample blog post — offline-first systems |
+| `blog/welcome-to-the-blog.html` | Sample blog post — Next.js/Node.js full-stack development |
 | `404.html` | Custom not-found page |
 | `favicon.svg` | Monogram icon |
 | `og.html` | 1200×630 social preview source, rendered to `og.png` |
@@ -31,7 +31,7 @@ This is now a multi-page static site. No build step, no dependencies, no framewo
 The blog section lives in the `blog/` directory:
 
 - **`blog/index.html`** — Blog archive with post listings
-- **`blog/welcome-to-the-blog.html`** — Sample first post about building offline-first systems in unreliable networks
+- **`blog/welcome-to-the-blog.html`** — Sample first post about Next.js & Node.js full-stack for remote teams
 
 Each blog page includes full front-matter for social preview and structured data.
 
@@ -79,4 +79,4 @@ chrome --headless --disable-gpu --screenshot=og.png --window-size=1200,630 og.ht
 
 - More blog posts in the `blog/` directory
 - Optional: a headshot, and 1–2 client quotes once reference letters arrive
-- Optional: a sanitised public demo of the offline-first pattern, using fake data
+- Optional: a sanitised public demo of the Next.js/Node.js pattern, using fake data

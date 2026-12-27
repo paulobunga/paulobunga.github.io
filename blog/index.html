@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paul Obunga — Blog</title>
+  <meta name="description" content="Paul Obunga's blog - thoughts on fullstack development, offline-first systems, and tech in Uganda">
+  <meta name="author" content="Paul Obunga">
+  <link rel="canonical" href="https://paulobunga.github.io/blog/">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "Paul Obunga Blog",
+    "url": "https://paulobunga.github.io/blog/",
+    "author": {
+      "@type": "Person",
+      "name": "Paul Obunga",
+      "url": "https://paulobunga.github.io/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html#top" aria-label="Paul Obunga — home">
+        <img class="brand__sig" src="signature.png" alt="" width="452" height="368" decoding="async">
+        <span class="brand__name">Paul Obunga</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#stack">Stack</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="blog.html" style="color: var(--accent); font-weight: 500;">Blog</a>
+      </nav>
+      <a class="btn btn--sm" href="mailto:paulobunga.one@gmail.com?subject=Project%20enquiry">Hire me</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="post-list">
+      <header class="post-list__header">
+        <h1 class="post-list__title">Blog</h1>
+        <p class="post-list__subtitle">Thoughts on fullstack development, offline-first systems, and tech in Uganda</p>
+      </header>
+
+      <div class="post-list__grid">
+        <!-- Sample blog post -->
+        <article class="post-card reveal" style="--i:1">
+          <div class="post-card__meta">
+            <time datetime="2026-12-20">December 20, 2026</time>
+            <span class="post-card__category">Offline-first</span>
+          </div>
+          <h3 class="post-card__title">Building offline-first systems in unreliable networks</h3>
+          <div class="post-card__excerpt">
+            <p>When I started building systems for Uganda's health institutions, one problem kept coming up: connectivity is unpredictable. Networks drop, data gets lost, and users need to keep working. In this post, I'll share how we built an offline-first registration system that captures records locally and syncs them safely when the network returns.</p>
+          </div>
+          <a class="post-card__read-more" href="welcome-to-the-blog.html">Read more →</a>
+        </article>
+
+        <!-- Another sample placeholder -->
+        <article class="post-card reveal" style="--i:2">
+          <div class="post-card__meta">
+            <time datetime="2026-11-15">November 15, 2026</time>
+            <span class="post-card__category">React</span>
+          </div>
+          <h3 class="post-card__title">State management patterns for large-scale React applications</h3>
+          <div class="post-card__excerpt">
+            <p>After years of working with React in production systems, I've settled on a set of patterns that scale from small projects to enterprise-grade applications. In this post, I cover my approach to directory structure, custom hooks, and avoiding prop drilling.</p>
+          </div>
+          <a class="post-card__read-more" href="#">Read more →</a>
+        </article>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__sign">
+        <span class="signature-tile">
+          <img src="signature.png" alt="Paul Obunga's signature" width="452" height="368" loading="lazy" decoding="async">
+        </span>
+        <p class="site-footer__sign-note">Thanks for reading — let's build something that lasts.</p>
+      </div>
+      <div class="site-footer__inner">
+        <p>© <span id="year">2026</span> Paul Obuka · Kampala, Uganda</p>
+        <p class="site-footer__note">Built by hand · Hosted on GitHub Pages</p>
+        <a class="to-top" href="index.html#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
